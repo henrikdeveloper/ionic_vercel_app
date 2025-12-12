@@ -1,0 +1,29 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>
+      Harry Potter Books
+    </ion-title>
+    <ion-buttons slot="end">
+      <ion-button routerLink="/favorites">
+        <ion-icon name="heart" slot="icon-only"></ion-icon>
+      </ion-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="ion-padding">
+  <div *ngIf="loading" class="ion-text-center ion-padding">
+    <ion-spinner></ion-spinner>
+    <p>Carregando magia...</p>
+  </div>
+
+  <div *ngIf="!loading && book" class="book-container ion-text-center">
+    <div class="cover-wrapper" (click)="goToDetails()">
+      <img [src]="book.cover" [alt]="book.originalTitle" class="book-cover">
+    </div>
+    <h2 class="book-title" (click)="goToDetails()">
+      Livro {{ book.number }} - {{ book.originalTitle }}
+    </h2>
+    <p class="hint">Toque na capa para ver detalhes</p>
+  </div>
+</ion-content>

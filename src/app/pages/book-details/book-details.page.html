@@ -1,0 +1,33 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>Detalhes do Livro</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="ion-padding">
+  <div *ngIf="book" class="details-container">
+    <h2 class="book-header">Livro {{ book.number }} - {{ book.originalTitle }}</h2>
+
+    <div class="cover-wrapper">
+      <img [src]="book.cover" [alt]="book.originalTitle" class="book-cover">
+    </div>
+
+    <div class="book-info">
+      <p><strong>Data de publicação:</strong> {{ book.releaseDate }}</p>
+      <p><strong>Páginas:</strong> {{ book.pages }}</p>
+      <p><strong>Descrição:</strong> {{ book.description }}</p>
+    </div>
+
+    <div class="actions">
+      <ion-button expand="block" color="primary" (click)="addToFavorites()">
+        <ion-icon name="heart" slot="start"></ion-icon>
+        Adicionar aos Favoritos
+      </ion-button>
+
+      <ion-button expand="block" color="medium" fill="outline" (click)="goBack()">
+        <ion-icon name="arrow-back" slot="start"></ion-icon>
+        Voltar à Página Inicial
+      </ion-button>
+    </div>
+  </div>
+</ion-content>

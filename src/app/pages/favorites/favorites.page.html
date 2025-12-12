@@ -1,0 +1,26 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/home"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Meus Favoritos</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <div *ngIf="favorites.length === 0" class="ion-padding ion-text-center">
+    <p>Você ainda não tem livros favoritos.</p>
+  </div>
+
+  <ion-list *ngIf="favorites.length > 0">
+    <ion-item *ngFor="let book of favorites">
+      <ion-thumbnail slot="start">
+        <img [src]="book.cover" [alt]="book.originalTitle" />
+      </ion-thumbnail>
+      <ion-label>
+        <h2>{{ book.originalTitle }}</h2>
+        <p>Livro {{ book.number }}</p>
+      </ion-label>
+    </ion-item>
+  </ion-list>
+</ion-content>

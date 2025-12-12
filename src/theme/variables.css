@@ -1,0 +1,107 @@
+// Ionic Variables and Theming. For more info, please see:
+// http://ionicframework.com/docs/theming/
+
+/** Ionic CSS Variables **/
+:root {
+    /** primary **/
+    --ion-color-primary: #5d4037;
+    --ion-color-primary-rgb: 93, 64, 55;
+    --ion-color-primary-contrast: #ffffff;
+    --ion-color-primary-contrast-rgb: 255, 255, 255;
+    --ion-color-primary-shade: #523830;
+    --ion-color-primary-tint: #6d534b;
+
+    /** secondary **/
+    --ion-color-secondary: #8d6e63;
+    --ion-color-secondary-rgb: 141, 110, 99;
+    --ion-color-secondary-contrast: #000000;
+    --ion-color-secondary-contrast-rgb: 0, 0, 0;
+    --ion-color-secondary-shade: #7c6157;
+    --ion-color-secondary-tint: #987d73;
+
+    /** tertiary **/
+    --ion-color-tertiary: #ffecb3;
+    --ion-color-tertiary-rgb: 255, 236, 179;
+    --ion-color-tertiary-contrast: #000000;
+    --ion-color-tertiary-contrast-rgb: 0, 0, 0;
+    --ion-color-tertiary-shade: #e0d09e;
+    --ion-color-tertiary-tint: #ffeebb;
+
+    /** success **/
+    --ion-color-success: #2dd36f;
+    --ion-color-success-rgb: 45, 211, 111;
+    --ion-color-success-contrast: #ffffff;
+    --ion-color-success-contrast-rgb: 255, 255, 255;
+    --ion-color-success-shade: #28ba62;
+    --ion-color-success-tint: #42d77d;
+
+    /** warning **/
+    --ion-color-warning: #ffc409;
+    --ion-color-warning-rgb: 255, 196, 9;
+    --ion-color-warning-contrast: #000000;
+    --ion-color-warning-contrast-rgb: 0, 0, 0;
+    --ion-color-warning-shade: #e0ac08;
+    --ion-color-warning-tint: #ffca22;
+
+    /** danger **/
+    --ion-color-danger: #eb445a;
+    --ion-color-danger-rgb: 235, 68, 90;
+    --ion-color-danger-contrast: #ffffff;
+    --ion-color-danger-contrast-rgb: 255, 255, 255;
+    --ion-color-danger-shade: #cf3c4f;
+    --ion-color-danger-tint: #ed576b;
+
+    /** dark **/
+    --ion-color-dark: #3e2723;
+    --ion-color-dark-rgb: 62, 39, 35;
+    --ion-color-dark-contrast: #ffffff;
+    --ion-color-dark-contrast-rgb: 255, 255, 255;
+    --ion-color-dark-shade: #36221f;
+    --ion-color-dark-tint: #513d39;
+
+    /** medium **/
+    --ion-color-medium: #795548;
+    --ion-color-medium-rgb: 121, 85, 72;
+    --ion-color-medium-contrast: #ffffff;
+    --ion-color-medium-contrast-rgb: 255, 255, 255;
+    --ion-color-medium-shade: #6a4b3f;
+    --ion-color-medium-tint: #86665a;
+
+    /** light **/
+    --ion-color-light: #fdf5e6;
+    --ion-color-light-rgb: 253, 245, 230;
+    --ion-color-light-contrast: #000000;
+    --ion-color-light-contrast-rgb: 0, 0, 0;
+    --ion-color-light-shade: #dfd8ca;
+    --ion-color-light-tint: #fdf6e9;
+
+    /* Custom Background */
+    --ion-background-color: #fdf5e6;
+    --ion-background-color-rgb: 253, 245, 230;
+    --ion-text-color: #3e2723;
+    --ion-text-color-rgb: 62, 39, 35;
+
+    --ion-toolbar-background: #5d4037;
+    --ion-toolbar-color: #ffffff;
+}
+
+/* Dark Mode can be adjusted or disabled if we want to force the library look */
+@media (prefers-color-scheme: dark) {
+    /* For now, let's override dark mode to keep the library aesthetic consistent,
+     or we could design a "Dark Library" theme. Let's stick to the requested "brown-likeish"
+     which implies a specific look, so we might want to soften the dark mode or keep it warm. */
+
+    body {
+        --ion-color-primary: #8d6e63;
+        --ion-color-primary-contrast: #ffffff;
+
+        --ion-background-color: #2d1b15;
+        --ion-background-color-rgb: 45, 27, 21;
+
+        --ion-text-color: #efebe9;
+        --ion-text-color-rgb: 239, 235, 233;
+
+        --ion-toolbar-background: #3e2723;
+        --ion-toolbar-color: #ffffff;
+    }
+}
