@@ -22,16 +22,21 @@ export class FavoritesService {
         }
     }
 
-    addFavorite(book: Book): void {
+    addFavorite(book: Book): boolean {
         const favorites = this.getFavorites();
-        // Avoid duplicates if necessary, though not explicitly required, it's good practice.
-        // However, requirements say "add to favorites", not "toggle".
-        // I'll check by originalTitle to avoid exact duplicates.
         const exists = favorites.some(b => b.originalTitle === book.originalTitle);
         if (!exists) {
             favorites.push(book);
             localStorage.setItem(this.storageKey, JSON.stringify(favorites));
+            return true;
         }
+        return false;
+    }
+
+    removeFavorite(book: Book): void {
+        let favorites = this.getFavorites();
+        favorites = favorites.filter(b => b.originalTitle !== book.originalTitle);
+        localStorage.setItem(this.storageKey, JSON.stringify(favorites));
     }
 
     isFavorite(book: Book): boolean {

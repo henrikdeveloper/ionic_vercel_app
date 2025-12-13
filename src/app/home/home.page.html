@@ -1,16 +1,3 @@
-<ion-header [translucent]="true">
-  <ion-toolbar>
-    <ion-title>
-      Harry Potter Books
-    </ion-title>
-    <ion-buttons slot="end">
-      <ion-button routerLink="/favorites">
-        <ion-icon name="heart" slot="icon-only"></ion-icon>
-      </ion-button>
-    </ion-buttons>
-  </ion-toolbar>
-</ion-header>
-
 <ion-content [fullscreen]="true" class="ion-padding">
   <div *ngIf="loading" class="ion-text-center ion-padding">
     <ion-spinner></ion-spinner>
@@ -27,3 +14,13 @@
     <p class="hint">Toque na capa para ver detalhes</p>
   </div>
 </ion-content>
+
+<ion-footer>
+  <ion-toolbar class="footer-toolbar-centered">
+    <div class="centered-button-container">
+      <ion-button class="centered-round-btn" routerLink="/favorites" shape="round">
+        <ion-icon name="heart"></ion-icon>
+      </ion-button>
+    </div>
+  </ion-toolbar>
+</ion-footer>

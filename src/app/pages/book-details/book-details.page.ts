@@ -37,15 +37,23 @@ export class BookDetailsPage implements OnInit {
 
   async addToFavorites() {
     if (this.book) {
-      this.favoritesService.addFavorite(this.book);
+      const added = this.favoritesService.addFavorite(this.book);
 
-      const alert = await this.alertController.create({
-        header: 'Sucesso',
-        message: 'Livro adicionado aos favoritos!',
-        buttons: ['OK']
-      });
-
-      await alert.present();
+      if (added) {
+        const alert = await this.alertController.create({
+          header: 'Sucesso',
+          message: 'Livro adicionado aos favoritos!',
+          buttons: ['OK']
+        });
+        await alert.present();
+      } else {
+        const alert = await this.alertController.create({
+          header: 'Atenção',
+          message: 'Este livro já está nos seus favoritos.',
+          buttons: ['OK']
+        });
+        await alert.present();
+      }
     }
   }
 }

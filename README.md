@@ -43,13 +43,16 @@ Desenvolver uma aplicação mobile híbrida utilizando Ionic 7 + Angular, consum
 > Adicione aqui os prints da aplicação.
 
 ### Tela Inicial
-![Home](screenshots/Home.png)
+![Home](screenshots/home.png)
 
 ### Tela de Detalhes
-![Detalhes](screenshots/Details.png)
+![Detalhes](screenshots/details.png)
 
 ### Tela de Favoritos
-![Favoritos](screenshots/Favorites.png)
+![Favoritos](screenshots/favorites.png)
+
+### Adicionado aos Favoritos
+![Adicionado](screenshots/added%20to%20favorite.png)
 
 ## Licença
 Este projeto está licenciado sob a licença Creative Commons Attribution 4.0 International (CC BY 4.0). Veja o arquivo [LICENSE](LICENSE) para mais detalhes.

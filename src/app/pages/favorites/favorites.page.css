@@ -2,3 +2,8 @@ ion-thumbnail {
     --size: 60px;
     --border-radius: 4px;
 }
+
+.delete-btn {
+    /* Always visible */
+    opacity: 1;
+}
